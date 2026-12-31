@@ -1,0 +1,14 @@
+AUTONOMIA AI v0.5 — local candidate QA
+
+Original v0.4 test files retained byte-identically.
+Original tests: 18/18 PASS.
+New regression tests: 16/16 PASS.
+Combined unittest discovery: 34/34 PASS.
+Original independent probe script (run separately): 10 PASS, 1 FAIL.
+The remaining historical probe expects arbitrary assertions to be rejected.
+v0.5 intentionally preserves completion as a claim, not verification; this
+preserves the original supported tests. New regressions verify unverified
+status, authenticated independent attestation, digest binding, integrity
+mismatch detection, and replay rejection. No original test is rewritten.
+This is a synthetic, local candidate only; independent final security review
+and production prerequisites remain open.
