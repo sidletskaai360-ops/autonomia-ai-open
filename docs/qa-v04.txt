@@ -1,0 +1,15 @@
+AUTONOMIA AI v0.4 - QA record
+
+Status: Experimental release candidate.
+
+Test command:
+python -m unittest discover -v
+
+Coverage targets:
+- Task approval and exclusive assignment
+- Persistent task state
+- Agent authentication and lease expiration
+- Access revocation and audit logging
+
+Independent verification of this repository snapshot is pending.
+Not production-ready.
